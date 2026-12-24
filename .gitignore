@@ -1,0 +1,18 @@
+# Credentials, configuration exports and private traces
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+*.pcap
+*.pcapng
+*.ovf
+*.ova
+*.vmdk
+*.vmem
+*.vmss
+*.vmsn
+config.xml
+private/
+raw-evidence/
